@@ -1,7 +1,7 @@
-# Smart Collection Assistant (SCA)
+# Trash Transform
 
 ## 🔍 Description
-Smart Collection Assistant is an automated object detection system using YOLOv8 integrated with RFID, ESP32, and Firebase for a reward points system. This intelligent waste sorting solution helps promote environmental consciousness through gamification.
+Trash Transform is an automated waste sorting system using YOLOv8 integrated with RFID, ESP32, and Firebase for a reward points system. This intelligent waste management solution helps promote environmental consciousness through technology and gamification.
 
 ## 🏗️ System Architecture
 
@@ -161,9 +161,9 @@ The server displays logs for:
 
 ## 🌟 Features
 
-- **Real-time Object Detection**: YOLOv8-powered computer vision
-- **RFID Integration**: User identification and tracking
-- **Reward System**: Points-based gamification through Firebase
-- **Multi-device Support**: Multiple ESP32 controllers
-- **Web Interface**: User-friendly upload interface
+- **Real-time Object Detection**: YOLOv8-powered computer vision for waste classification
+- **RFID Integration**: User identification and tracking system
+- **Reward System**: Points-based gamification through Firebase to encourage proper waste sorting
+- **Multi-device Support**: Multiple ESP32 controllers for scalable deployment
+- **Web Interface**: User-friendly upload interface for manual detection
 - **Live Monitoring**: Real-time status updates via OLED displays
